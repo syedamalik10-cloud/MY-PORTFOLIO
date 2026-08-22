@@ -1,0 +1,324 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #263238;
+    background: #f7f4ef;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+header {
+    background: #294c60;
+    color: white;
+    padding: 18px 7%;
+}
+
+.navbar {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+}
+
+.nav-links a {
+    display: block;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    background: #e6b566;
+    color: #263238;
+}
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 55px 7%;
+}
+
+.hero {
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h1 {
+    font-size: 2.8rem;
+    margin-bottom: 12px;
+    color: #294c60;
+}
+
+.hero-text h2 {
+    font-size: 1.35rem;
+    color: #9a633b;
+    margin-bottom: 18px;
+}
+
+.hero-text p {
+    margin-bottom: 20px;
+}
+
+.profile-photo {
+    width: 220px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 14px;
+    border: 5px solid white;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+
+.button {
+    display: inline-block;
+    background: #294c60;
+    color: white;
+    padding: 10px 17px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #9a633b;
+    transform: translateY(-2px);
+}
+
+.page-title {
+    text-align: center;
+    color: #294c60;
+    margin-bottom: 12px;
+    font-size: 2.2rem;
+}
+
+.page-intro {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 35px;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+}
+
+.card h3 {
+    color: #294c60;
+    margin-bottom: 10px;
+}
+
+.travel-card {
+    overflow: hidden;
+    padding: 0;
+}
+
+.travel-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.travel-card .card-content {
+    padding: 22px;
+}
+
+.travel-image {
+    width: 100%;
+    max-height: 430px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 20px 0 25px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.1);
+}
+
+.contact-box {
+    max-width: 650px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.contact-box p {
+    margin: 10px 0;
+}
+
+footer {
+    background: #294c60;
+    color: white;
+    text-align: center;
+    padding: 28px 7%;
+    margin-top: 20px;
+}
+
+.social-links {
+    margin-top: 10px;
+}
+
+.social-links a {
+    margin: 0 7px;
+    color: #f2cf91;
+}
+
+.social-links a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 800px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding-top: 25px;
+    }
+
+    .hero-text h1 {
+        font-size: 2.2rem;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+    main {
+        padding: 35px 5%;
+    }
+
+    .nav-links {
+        justify-content: center;
+    }
+
+    .nav-links a {
+        font-size: 0.9rem;
+        padding: 7px 9px;
+    }
+
+    .profile-photo {
+        width: 190px;
+        height: 240px;
+    }
+}
+
+
+.travel-main {
+    background: #fffdf9;
+}
+
+.travel-box {
+    background: #ffffff;
+    border: 2px solid #d9c7a9;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 900px;
+    border-radius: 8px;
+}
+
+.travel-box h2 {
+    color: #294c60;
+    margin-bottom: 10px;
+}
+
+.small-heading {
+    text-align: center;
+    color: #294c60;
+    margin: 30px 0 15px;
+}
+
+.simple-photo-row {
+    display: flex;
+    gap: 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.photo-card {
+    background: white;
+    border: 1px solid #cfcfcf;
+    padding: 10px;
+    flex: 1;
+    text-align: center;
+}
+
+.photo-card img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+}
+
+.photo-card p,
+.single-photo p {
+    padding: 10px 5px;
+}
+
+.single-photo {
+    background: white;
+    border: 1px solid #cfcfcf;
+    padding: 10px;
+    max-width: 600px;
+    margin: auto;
+    text-align: center;
+}
+
+.single-photo img {
+    width: 100%;
+    max-height: 550px;
+    object-fit: cover;
+}
+
+.travel-list {
+    padding-left: 25px;
+}
+
+.travel-list li {
+    margin: 8px 0;
+}
+
+
+
+@media (max-width: 700px) {
+    .simple-photo {
+        flex-direction: column;
+    }
+}
+  
+
